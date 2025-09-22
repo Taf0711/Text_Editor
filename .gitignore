@@ -1,0 +1,8 @@
+kilo
+*.o
+*.out
+*.exe
+*.obj
+*.class
+*.dll
+*.so
